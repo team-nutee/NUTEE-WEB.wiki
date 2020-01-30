@@ -11,12 +11,5 @@ GET /api/notice
 **Response**
 > Sucess
 ```json 
-{
-    "a": "2020년 2월 졸업예정자 특별과정 신청/취소 안내...",
-    "b": "[열림교양대학 겨울계절학기]'영어다의어II' 강의실...",
-    "c": "[상명대학교] 2020학년도 1학기 학점교류 안내 ",
-    "d": "2019년 하반기 서울시 대학생 학자금대출 이자지원...",
-    "e": "[교수학습]겨울방학 MOS 단기특강 교육비 환급안내...",
-    "f": "성공회대학교 2020년도 새내기 새로 배움터 새내기..."
-}
+{"content":{"b":"[열림교양대학]디지털과스토리텔링 강의시간 및 강의실...","a":"[교무처] 학과제(2018학년도 이전 입학) 복학예...","f":"성공회대학교 2020년도 새내기 새로 배움터 새내기...","d":"[장학] 2020-1학기 학부 인턴근로장학생 1차 ...","e":"각 군 현역병 모집일정(2월) 홍보","c":"[숙명여자대학교] 2020학년도 1학기 학점교류 안..."},"href":{"href2":"http://www.skhu.ac.kr/board/boardread.aspx?idx=34722&amp;curpage=1&amp;bsid=10005&amp;searchBun=53","href3":"http://www.skhu.ac.kr/board/boardread.aspx?idx=34697&amp;curpage=1&amp;bsid=10038&amp;searchBun=89","href1":"http://www.skhu.ac.kr/board/boardread.aspx?idx=34724&amp;curpage=1&amp;bsid=10004&amp;searchBun=51","href6":"http://www.skhu.ac.kr/board/boardread.aspx?idx=34599&amp;curpage=1&amp;bsid=10008","href4":"http://www.skhu.ac.kr/board/boardread.aspx?idx=34730&amp;curpage=1&amp;bsid=10006&amp;searchBun=75","href5":"http://www.skhu.ac.kr/board/boardread.aspx?idx=34719&amp;curpage=1&amp;bsid=10007"}}
 ```
