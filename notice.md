@@ -44,7 +44,8 @@ idx=34818&curpage=1&bsid=10038&searchBun=89","http://www.skhu.ac.kr/board/boardr
 idx=34813&curpage=1&bsid=10038&searchBun=89","http://www.skhu.ac.kr/board/boardread.aspx?
 idx=34779&curpage=1&bsid=10038","http://www.skhu.ac.kr/board/boardread.aspx?idx=34743&curpage=1&bsid=10038"],
 ["http://www.skhu.ac.kr/board/boardread.aspx?
-idx=34865&curpage=1&bsid=10006&searchBun=75","http://www.skhu.ac.kr/board/boardread.aspx?idx=34916&curpage=1&bsid=10006&searchBun=75","http://www.skhu.ac.kr/board/boardread.aspx?idx=34908&curpage=1&bsid=10006&searchBun=75","http://www.skhu.ac.kr/board/boardread.aspx?idx=34886&curpage=1&bsid=10006&searchBun=75","http://www.skhu.ac.kr/board/boardread.aspx?idx=34876&curpage=1&bsid=10006","http://www.skhu.ac.kr/board/boardread.aspx?idx=34844&curpage=1&bsid=10006"],["http://www.skhu.ac.kr/board/boardread.aspx?idx=34913&curpage=1&bsid=10007&undefined","http://www.skhu.ac.kr/board/boardread.aspx?
+idx=34865&curpage=1&bsid=10006&searchBun=75","http://www.skhu.ac.kr/board/boardread.aspx?
+idx=34916&curpage=1&bsid=10006&searchBun=75","http://www.skhu.ac.kr/board/boardread.aspx?idx=34908&curpage=1&bsid=10006&searchBun=75","http://www.skhu.ac.kr/board/boardread.aspx?idx=34886&curpage=1&bsid=10006&searchBun=75","http://www.skhu.ac.kr/board/boardread.aspx?idx=34876&curpage=1&bsid=10006","http://www.skhu.ac.kr/board/boardread.aspx?idx=34844&curpage=1&bsid=10006"],["http://www.skhu.ac.kr/board/boardread.aspx?idx=34913&curpage=1&bsid=10007&undefined","http://www.skhu.ac.kr/board/boardread.aspx?
 idx=34910&curpage=1&bsid=10007&undefined","http://www.skhu.ac.kr/board/boardread.aspx?
 idx=34907&curpage=1&bsid=10007&undefined","http://www.skhu.ac.kr/board/boardread.aspx?
 idx=34887&curpage=1&bsid=10007&undefined","http://www.skhu.ac.kr/board/boardread.aspx?
