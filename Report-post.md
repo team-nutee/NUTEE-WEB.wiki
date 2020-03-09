@@ -15,6 +15,6 @@ GET /api/post/:id/report
 > Success : 200
 ```json
 {
-     123
+     "123"
 }
 ```
