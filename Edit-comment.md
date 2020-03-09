@@ -14,7 +14,7 @@ PATCH /api/post/:postId/comment/:id
 > Success : 200
 ```json
 {
-     "content":안녕하세요,
+     "content":"안녕하세요",
 }
 ```
 > Fail : 403 로그인 된 user id와 댓글 작성자의 id가 다를 때
