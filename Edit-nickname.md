@@ -7,13 +7,13 @@ PATCH /api/user/nickname
 > header
 ```json
 
-	cookie: "쿠키 값",
+	"cookie": "쿠키 값",
 
 ```
 > body
 ```json
 {
-	nickname: "김은우",
+	"nickname": "김은우",
 }
 ```
 
