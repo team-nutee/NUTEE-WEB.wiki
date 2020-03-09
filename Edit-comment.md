@@ -4,6 +4,13 @@
 PATCH /api/post/:postId/comment/:id
 ```
 ### Request
+> header
+```json
+
+	"cookie": "쿠키 값",
+
+```
+> body
 ```json
 {
 	"content":"안녕하세요",
