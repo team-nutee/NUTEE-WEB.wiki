@@ -1,7 +1,7 @@
 ## 게시물 신고
 > Context-type : application/json
 ```http
-GET /api/post/:id/report
+POST /api/post/:id/report
 ```
 ### Request
 ```json
