@@ -3,7 +3,7 @@
 \
 []()
 **계정 관리**
-- [회원 가입](https://github.com/team-nutee/NUTEE-WEB/wiki/sign_up)
+- [회원 가입](https://github.com/team-nutee/NUTEE-WEB/wiki/sign_up) 
 
 \
 []()
@@ -21,7 +21,7 @@
 []()
 **공지사항**
 
-- [공지사항 조회](https://github.com/team-nutee/NUTEE-WEB/wiki/notice)
+- [공지사항 조회](https://github.com/team-nutee/NUTEE-WEB/wiki/notice) | iOS 
 
 \
 []()
@@ -33,7 +33,6 @@
 []()
 **마이페이지**
 1. 메인 페이지
-	- [마이페이지 유저정보 및 내가올린 게시물](https://github.com/Flood-SOPT25th/Flood-Server/wiki/mypage_main_info)
 
 2. 프로필 수정 
  	- [프로필 생성 및 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-profile)
