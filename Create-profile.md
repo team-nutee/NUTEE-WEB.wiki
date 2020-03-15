@@ -1,5 +1,5 @@
 ## 프로필 생성 및 변경
-> Context-type : multipart/form-data
+> Content-type : multipart/form-data
 ```http
 POST /api/user/profile
 ```
