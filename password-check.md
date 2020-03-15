@@ -1,5 +1,5 @@
 ## 비밀번호 확인
-> Context-type : multipart/x-www-form-urlencoded
+> Context-type : application/json
 ```http
 POST /api/user/passwordcheck
 ```
