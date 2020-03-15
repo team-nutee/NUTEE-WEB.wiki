@@ -1,5 +1,5 @@
 ## 비밀번호 재발급
-> Context-type : multipart/form-data
+> Content-type : text/html
 ```http
 POST /api/user/reissuance
 ```
