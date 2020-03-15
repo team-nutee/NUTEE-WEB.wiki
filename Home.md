@@ -8,6 +8,8 @@
 - [비밀번호 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/password-check)
 - [비밀번호 재발급](https://github.com/team-nutee/NUTEE-WEB/wiki/password-reissuance)
 - [비밀번호 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/password-change)
+- [OTP 전송](https://github.com/team-nutee/NUTEE-WEB/wiki/OTP-send)
+- [OTP 인증](https://github.com/team-nutee/NUTEE-WEB/wiki/OTP-check)
 
 \
 []()
