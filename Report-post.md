@@ -1,5 +1,5 @@
 ## 게시물 신고
-> Context-type : application/json
+> Content-type : application/json
 ```http
 POST /api/post/:id/report
 ```
