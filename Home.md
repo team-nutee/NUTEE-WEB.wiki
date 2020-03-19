@@ -44,5 +44,5 @@
 
 2. 프로필 수정 
  	- [프로필 생성 및 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-profile)
- 	- [닉네임 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-nickname)
+ 	- [닉네임 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/nickname-change)
 
