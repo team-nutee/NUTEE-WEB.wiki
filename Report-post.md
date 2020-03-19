@@ -7,12 +7,11 @@ POST /api/post/:id/report
 ```json
 {
 	"content":"신고 사유",
-	"PostId":"123",
 }
 ```
 
 ### Response
 > Success : 200
 ```json
-"123"
+"1"
 ```
