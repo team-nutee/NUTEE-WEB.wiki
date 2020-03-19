@@ -3,14 +3,14 @@
 \
 []()
 **계정 관리**
-- [로그인](https://github.com/team-nutee/NUTEE-WEB/wiki/sign_in)
-- [회원 가입](https://github.com/team-nutee/NUTEE-WEB/wiki/sign_up) 
-- [아이디 찾기](https://github.com/team-nutee/NUTEE-WEB/wiki/find-id)
+- [로그인](https://github.com/team-nutee/NUTEE-WEB/wiki/sign_in) | iOS
+- [회원 가입](https://github.com/team-nutee/NUTEE-WEB/wiki/sign_up) | iOS 
+- [아이디 찾기](https://github.com/team-nutee/NUTEE-WEB/wiki/find-id) | iOS
 - [비밀번호 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/password-check)
-- [비밀번호 재발급](https://github.com/team-nutee/NUTEE-WEB/wiki/password-reissuance)
+- [비밀번호 재발급](https://github.com/team-nutee/NUTEE-WEB/wiki/password-reissuance) | iOS
 - [비밀번호 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/password-change)
-- [OTP 전송](https://github.com/team-nutee/NUTEE-WEB/wiki/OTP-send)
-- [OTP 인증](https://github.com/team-nutee/NUTEE-WEB/wiki/OTP-check)
+- [OTP 전송](https://github.com/team-nutee/NUTEE-WEB/wiki/OTP-send) | iOS
+- [OTP 인증](https://github.com/team-nutee/NUTEE-WEB/wiki/OTP-check) | iOS
 
 \
 []()
@@ -21,7 +21,7 @@
 []()
 **게시물**
 
-- [게시물 신고](https://github.com/team-nutee/NUTEE-WEB/wiki/Report-post)
+- [게시물 신고](https://github.com/team-nutee/NUTEE-WEB/wiki/Report-post) | iOS
 - [게시물 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-post)
 
 
@@ -44,6 +44,6 @@
 1. 메인 페이지
 
 2. 프로필 수정 
- 	- [프로필 생성 및 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-profile)
- 	- [닉네임 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/nickname-change)
+ 	- [프로필 생성 및 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-profile) | iOS 
+ 	- [닉네임 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/nickname-change) | iOS 
 
