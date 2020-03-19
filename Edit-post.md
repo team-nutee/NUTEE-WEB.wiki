@@ -13,9 +13,9 @@ PATCH /api/post
 > body
 ```json
 {
-	"postId":"3", 
+	"postId":3, 
 	"content":"안녕하세요 #냥스타그램", 
-	"image":345.jpg,  
+	"image":"345.jpg",  
 }
 ```
 
