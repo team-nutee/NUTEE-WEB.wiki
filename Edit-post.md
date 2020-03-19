@@ -15,7 +15,7 @@ PATCH /api/post
 {
 	"postId":"3", 
 	"content":"안녕하세요 #냥스타그램", 
-	"image":"345.jpg", // form-data
+	"image":"345.jpg",  /form-data
 }
 ```
 
