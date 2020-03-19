@@ -6,7 +6,7 @@ GET /api/user/:id
 ### Request
 ```json
 {
-	id: 2,
+        "id": 2,
 }
 ```
 
