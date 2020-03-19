@@ -22,6 +22,7 @@
 **게시물**
 
 - [게시물 신고](https://github.com/team-nutee/NUTEE-WEB/wiki/Report-post)
+- [게시물 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-post)
 
 
 \
