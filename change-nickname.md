@@ -22,3 +22,9 @@ PATCH /api/user/nickname
 ```json
 
      "김은우"
+
+```
+> Fail : 409 이미 사용중인 닉네임일 경우
+```
+     "message":"이미 사용중인 닉네임입니다."
+```
