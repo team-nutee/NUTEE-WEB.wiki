@@ -21,7 +21,7 @@ POST /api/post/:id/like
 > Success : 200
 ```json
 {
-    userId: 2
+    "userId": 2
 }
 ```
 > Fail : 404 게시물이 없을 경우
