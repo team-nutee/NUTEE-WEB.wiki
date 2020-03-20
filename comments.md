@@ -6,7 +6,7 @@ GET /api/post/:id/comments
 ### Request
 ```json
 {
-	id: 2,
+	"id": 2,
 }
 ```
 
