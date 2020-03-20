@@ -23,6 +23,8 @@
 
 - [게시물 신고](https://github.com/team-nutee/NUTEE-WEB/wiki/Report-post) | iOS
 - [게시물 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-post)
+- [좋아요](https://github.com/team-nutee/NUTEE-WEB/wiki/Like)
+- [좋아요 취소](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-like)
 
 
 \
