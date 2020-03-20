@@ -23,8 +23,8 @@
 
 - [게시물 신고](https://github.com/team-nutee/NUTEE-WEB/wiki/Report-post) | iOS
 - [게시물 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-post)
-- [좋아요](https://github.com/team-nutee/NUTEE-WEB/wiki/Like)
-- [좋아요 취소](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-like)
+- [좋아요](https://github.com/team-nutee/NUTEE-WEB/wiki/Like) | iOS
+- [좋아요 취소](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-like) | iOS
 
 
 \
@@ -47,7 +47,7 @@
 []()
 **마이페이지**
 1. 메인 페이지
- 	- [타인의 프로필](https://github.com/team-nutee/NUTEE-WEB/wiki/user-information)
+ 	- [타인의 프로필](https://github.com/team-nutee/NUTEE-WEB/wiki/user-information) | iOS
 2. 프로필 수정 
  	- [프로필 생성 및 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-profile) | iOS 
  	- [닉네임 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/nickname-change) | iOS 
