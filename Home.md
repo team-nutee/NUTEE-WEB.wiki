@@ -38,6 +38,7 @@
 - [댓글 보기](https://github.com/team-nutee/NUTEE-WEB/wiki/comments)
 - [댓글 달기](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-comment)
 - [댓글 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-comment)
+- [댓글 삭제](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-comment)
 - [대댓글](https://github.com/team-nutee/NUTEE-WEB/wiki/recomment)
 
 \
