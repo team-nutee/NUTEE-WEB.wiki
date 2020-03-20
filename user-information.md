@@ -1,4 +1,4 @@
-## 타인의 정보 불러오기
+## 타인의 정보 불러오기 | iOS
 > Context-type : application/json
 ```http
 GET /api/user/:id
