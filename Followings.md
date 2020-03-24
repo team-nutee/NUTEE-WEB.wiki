@@ -15,10 +15,10 @@ GET /api/user/:id/followings
 > Success : 200
 ```json
    user: {
-           "id": 1, 
-           "nickname": "aaa",
-           "image": {
-                "src": "123.jpg" 
-            }
-    },
+       "id": 1, 
+       "nickname": "aaa",
+       "image": {
+             "src": "123.jpg" 
+       }
+   },
 ```
