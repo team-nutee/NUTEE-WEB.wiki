@@ -17,7 +17,7 @@ GET /api/user/:id/followings
    user: {
            "id": 1, 
            "nickname": "aaa",
-            image: {
+           "image": {
                 "src": "123.jpg" 
             }
     },
