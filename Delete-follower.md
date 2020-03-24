@@ -15,6 +15,6 @@ DELETE /api/user/:id/follower
 > Success : 200
 ```json
 {
-      2
+      "2"
 }
 ```
