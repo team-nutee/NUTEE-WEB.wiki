@@ -29,6 +29,17 @@
 
 \
 []()
+**follow**
+
+- [follow](https://github.com/team-nutee/NUTEE-WEB/wiki/Follow)
+- [follow 취소](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-follow)
+- [follower 삭제](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-follower)
+- [followers 목록](https://github.com/team-nutee/NUTEE-WEB/wiki/Followers)
+- [followings 목록](https://github.com/team-nutee/NUTEE-WEB/wiki/Followings)
+
+
+\
+[]()
 **공지사항**
 
 - [공지사항 조회](https://github.com/team-nutee/NUTEE-WEB/wiki/notice) | iOS 
