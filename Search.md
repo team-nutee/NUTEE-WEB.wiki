@@ -1,7 +1,7 @@
 ## 게시물/유저 검색
 > Context-type : application/json
 ```http
-GET /api/search/:text?lastId=0&limit=10
+GET /api/search/:text
 ```
 ### Request
 > Query Params
