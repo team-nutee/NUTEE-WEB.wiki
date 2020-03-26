@@ -7,8 +7,8 @@ GET /api/search/:text?lastId=0&limit=10
 > Query Params
 ```json
 {
-	"lastId": "0",
-	"limit": "10",
+	"lastId": 0,
+	"limit": 10,
 }
 ```
 
