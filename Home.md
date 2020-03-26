@@ -16,6 +16,8 @@
 []()
 **Main 피드 화면**
 
+- [검색 기능](https://github.com/team-nutee/NUTEE-WEB/wiki/Search)
+- [해시태그 검색](https://github.com/team-nutee/NUTEE-WEB/wiki/Hashtags)
 
 \
 []()
