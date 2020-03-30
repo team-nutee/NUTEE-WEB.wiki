@@ -14,7 +14,7 @@ POST /api/user/idcheck
 > Success : 200
 ```json
 {
-     "message":"아이디 중복체크 성공."
+     "아이디 중복체크 성공."
 }
 ```
 > Fail : 409 이미 사용하고 있는 아이디일 경우
