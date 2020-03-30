@@ -13,9 +13,9 @@ POST /api/user/nicknamecheck
 ### Response
 > Success : 200
 ```json
-{
-     "message":"닉네임 중복체크 성공."
-}
+
+     닉네임 중복체크 성공.
+
 ```
 > Fail : 409 이미 사용하고 있는 닉네임일 경우
 ```
