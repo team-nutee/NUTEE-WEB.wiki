@@ -1,4 +1,4 @@
-# Base URI: http://localhost:9425
+# Base URI: http://13.124.232.115:9425
 
 \
 []()
@@ -33,11 +33,11 @@
 []()
 **follow**
 
-- [follow](https://github.com/team-nutee/NUTEE-WEB/wiki/Follow)
-- [follow 취소](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-follow)
-- [follower 삭제](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-follower)
-- [followers 조회](https://github.com/team-nutee/NUTEE-WEB/wiki/Followers)
-- [followings 조회](https://github.com/team-nutee/NUTEE-WEB/wiki/Followings)
+- [follow](https://github.com/team-nutee/NUTEE-WEB/wiki/Follow) | iOS
+- [follow 취소](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-follow) | iOS
+- [follower 삭제](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-follower) 
+- [followers 조회](https://github.com/team-nutee/NUTEE-WEB/wiki/Followers) | iOS
+- [followings 조회](https://github.com/team-nutee/NUTEE-WEB/wiki/Followings) | iOS
 
 
 \
