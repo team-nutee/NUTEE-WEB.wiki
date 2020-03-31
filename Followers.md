@@ -1,7 +1,7 @@
 ## followers
 > Context-type : application/json
 ```http
-GET /api/user/:id/followers
+GET /api/user/:id/followers?offset=${offset}&limit=${limit}
 ```
 ### Request
 > header
