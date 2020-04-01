@@ -5,8 +5,8 @@
 **계정 관리**
 - [로그인](https://github.com/team-nutee/NUTEE-WEB/wiki/sign_in) | iOS
 - [회원 가입](https://github.com/team-nutee/NUTEE-WEB/wiki/sign_up) | iOS
-- [아이디 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/Id-check)
-- [닉네임 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/Nickname-check)
+- [아이디 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/Id-check) | iOS
+- [닉네임 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/Nickname-check) | iOS
 - [아이디 찾기](https://github.com/team-nutee/NUTEE-WEB/wiki/find-id) | iOS
 - [비밀번호 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/password-check)
 - [비밀번호 재발급](https://github.com/team-nutee/NUTEE-WEB/wiki/password-reissuance) | iOS
@@ -37,7 +37,7 @@
 
 - [follow](https://github.com/team-nutee/NUTEE-WEB/wiki/Follow) | iOS
 - [follow 취소](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-follow) | iOS
-- [follower 삭제](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-follower) 
+- [follower 삭제](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-follower) | iOS
 - [followers 조회](https://github.com/team-nutee/NUTEE-WEB/wiki/Followers) | iOS
 - [followings 조회](https://github.com/team-nutee/NUTEE-WEB/wiki/Followings) | iOS
 
