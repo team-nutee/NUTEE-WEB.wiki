@@ -8,9 +8,9 @@
 - [아이디 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/Id-check) | iOS
 - [닉네임 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/Nickname-check) | iOS
 - [아이디 찾기](https://github.com/team-nutee/NUTEE-WEB/wiki/find-id) | iOS
-- [비밀번호 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/password-check)
+- [비밀번호 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/password-check) | iOS
 - [비밀번호 재발급](https://github.com/team-nutee/NUTEE-WEB/wiki/password-reissuance) | iOS
-- [비밀번호 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/password-change)
+- [비밀번호 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/password-change) | iOS
 - [OTP 전송](https://github.com/team-nutee/NUTEE-WEB/wiki/OTP-send) | iOS
 - [OTP 인증](https://github.com/team-nutee/NUTEE-WEB/wiki/OTP-check) | iOS
 
@@ -54,9 +54,9 @@
 
 - [댓글 보기](https://github.com/team-nutee/NUTEE-WEB/wiki/comments) | iOS
 - [댓글 달기](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-comment) | iOS
-- [댓글 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-comment)
-- [댓글 삭제](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-comment)
-- [대댓글](https://github.com/team-nutee/NUTEE-WEB/wiki/recomment)
+- [댓글 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-comment) 
+- [댓글 삭제](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-comment) 
+- [대댓글](https://github.com/team-nutee/NUTEE-WEB/wiki/recomment) 
 
 \
 []()
