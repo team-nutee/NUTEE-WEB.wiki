@@ -54,8 +54,8 @@
 
 - [댓글 보기](https://github.com/team-nutee/NUTEE-WEB/wiki/comments) | iOS
 - [댓글 달기](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-comment) | iOS
-- [댓글 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-comment) 
-- [댓글 삭제](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-comment) 
+- [댓글 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-comment) | iOS
+- [댓글 삭제](https://github.com/team-nutee/NUTEE-WEB/wiki/Delete-comment) | iOS
 - [대댓글](https://github.com/team-nutee/NUTEE-WEB/wiki/recomment) 
 
 \
