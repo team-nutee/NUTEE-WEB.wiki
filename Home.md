@@ -18,6 +18,7 @@
 []()
 **Main 피드 화면**
 
+- [Main](https://github.com/team-nutee/NUTEE-WEB/wiki/Main)
 - [검색 기능](https://github.com/team-nutee/NUTEE-WEB/wiki/Search) | iOS
 - [해시태그 검색](https://github.com/team-nutee/NUTEE-WEB/wiki/Hashtags)
 
@@ -64,6 +65,7 @@
 **마이페이지**
 1. 메인 페이지
  	- [타인의 프로필](https://github.com/team-nutee/NUTEE-WEB/wiki/user-information) | iOS
+ 	- [유저 게시물 받아오기](https://github.com/team-nutee/NUTEE-WEB/wiki/User-posts)
 2. 프로필 수정 
  	- [프로필 생성 및 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-profile) | iOS 
  	- [닉네임 변경](https://github.com/team-nutee/NUTEE-WEB/wiki/nickname-change) | iOS 
