@@ -14,8 +14,6 @@ POST /api/user/:id/posts
 > Success : 200
 ```json
 {
-     [
-    {
         "id": 2,
         "content": "ㅎㅎ",
         "isDeleted": false,
@@ -148,7 +146,5 @@ POST /api/user/:id/posts
                 }
             }
         ]
-    }
-]
 }
 ```
