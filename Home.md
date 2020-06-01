@@ -4,6 +4,7 @@
 []()
 **계정 관리**
 - [로그인](https://github.com/team-nutee/NUTEE-WEB/wiki/sign_in) | iOS
+- [로그아웃](https://github.com/team-nutee/NUTEE-WEB/wiki/Logout)
 - [회원 가입](https://github.com/team-nutee/NUTEE-WEB/wiki/sign_up) | iOS
 - [아이디 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/Id-check) | iOS
 - [닉네임 확인](https://github.com/team-nutee/NUTEE-WEB/wiki/Nickname-check) | iOS
@@ -26,6 +27,7 @@
 []()
 **게시물**
 
+- [게시물 보기](https://github.com/team-nutee/NUTEE-WEB/wiki/post)
 - [게시물 작성](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-post)
 - [게시물 신고](https://github.com/team-nutee/NUTEE-WEB/wiki/Report-post) | iOS
 - [게시물 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-post) | iOS
