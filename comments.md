@@ -7,6 +7,8 @@ GET /api/post/:id/comments
 ```json
 {
 	"id": 2,
+        "limit": 10,
+        "offset": 1
 }
 ```
 
