@@ -1,5 +1,5 @@
 ## 게시물 작성
-> Context-type : application/json
+> Context-type : multipart/form-data
 ```http
 POST /api/post
 ```
