@@ -26,6 +26,7 @@
 []()
 **게시물**
 
+- [게시물 작성](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-post)
 - [게시물 신고](https://github.com/team-nutee/NUTEE-WEB/wiki/Report-post) | iOS
 - [게시물 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-post) | iOS
 - [좋아요](https://github.com/team-nutee/NUTEE-WEB/wiki/Like) | iOS
