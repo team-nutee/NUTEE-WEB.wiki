@@ -1,5 +1,5 @@
 ## 게시물 보기
-> Context-type : multipart/form-data
+> Context-type : application/json
 ```http
 GET /api/post/:id
 ```
