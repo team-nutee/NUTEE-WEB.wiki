@@ -1,0 +1,47 @@
+## 게시물 작성
+> Context-type : application/json
+```http
+POST /api/post
+```
+### Request
+> header
+```json
+{
+	"Cookie":"쿠키 값",
+}
+```
+> body
+```json
+{
+	"postId":3, 
+	"content":"안녕하세요 #냥스타그램", 
+	"image":"345.jpg",  
+}
+```
+
+### Response
+> Success : 200
+```json
+{
+    "id": 3,
+    "content": "안녕하세요 #냥스타그램",
+    "isDeleted": false,
+    "isBlocked": false,
+    "createdAt": "2020-03-19T05:58:20.000Z",
+    "updatedAt": "2020-03-19T06:06:31.000Z",
+    "UserId": 1,
+    "RetweetId": null,
+    "User": {
+        "id": 1,
+        "nickname": "aaa"
+    },
+    "Images": [],
+    "Likers": []
+}
+```
+> Fail : 401 로그인을 하지 않았을 때
+```
+{
+     "message": "로그인이 필요합니다."
+}
+```
