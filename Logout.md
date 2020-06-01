@@ -13,7 +13,7 @@ POST /api/user/logout
 
 ### Response
 > Success : 200
-```json
+```
 {
     "message": "logout 성공"
 }
