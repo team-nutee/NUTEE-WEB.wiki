@@ -1,5 +1,5 @@
 ## 게시물 수정
-> Context-type : application/json
+> Context-type : multipart/form-data
 ```http
 PATCH /api/post
 ```
