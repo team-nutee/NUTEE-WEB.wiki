@@ -29,6 +29,7 @@
 
 - [게시물 보기](https://github.com/team-nutee/NUTEE-WEB/wiki/post)
 - [게시물 작성](https://github.com/team-nutee/NUTEE-WEB/wiki/Create-post)
+- [게시물 작성시 이미지 업로드](https://github.com/team-nutee/NUTEE-WEB/wiki/Upload-images)
 - [게시물 신고](https://github.com/team-nutee/NUTEE-WEB/wiki/Report-post) | iOS
 - [게시물 수정](https://github.com/team-nutee/NUTEE-WEB/wiki/Edit-post) | iOS
 - [좋아요](https://github.com/team-nutee/NUTEE-WEB/wiki/Like) | iOS
