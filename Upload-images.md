@@ -1,4 +1,4 @@
-## 게시물 작성시 이미지 업로드
+## 이미지 업로드
 > Context-type : multipart/form-data
 ```http
 POST /api/post/images
