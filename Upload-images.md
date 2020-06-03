@@ -12,6 +12,7 @@ POST /api/post/images
 
 }
 ```
+* image의 filename을 클라이언트로 보내서 게시글을 등록할 때 사용할 수 있게 함
 
 ### Response
 > Success : 200
