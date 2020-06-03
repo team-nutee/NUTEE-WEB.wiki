@@ -35,7 +35,7 @@ POST /api/post
         "id": 1,
         "nickname": "aaa"
     },
-    "Images": [],
+    "Images": ["345.jpg"],
     "Likers": []
 }
 ```
