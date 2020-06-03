@@ -14,7 +14,7 @@ POST /api/post
 ```json
 {
 	"content":"안녕하세요 #냥스타그램", 
-	"image":"345.jpg",  // 게시물 작성시 이미지 업로드 문서 참고
+	"image":"345.jpg",  
 }
 ```
 
