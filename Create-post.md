@@ -11,6 +11,7 @@ POST /api/post
 }
 ```
 > body
+* 게시물 작성시 이미지 업로드 참고: <https://github.com/team-nutee/NUTEE-WEB/wiki/Upload-images>
 ```json
 {
 	"content":"안녕하세요 #냥스타그램", 
