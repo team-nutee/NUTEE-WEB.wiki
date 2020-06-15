@@ -7,7 +7,7 @@ POST /api/user/nicknamecheck
 > body
 ```json
 {
-	"userId":"asdf123",
+	"nickname":"asdf123",
 }
 ```
 
